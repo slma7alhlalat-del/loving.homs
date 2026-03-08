@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>موقعنا</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+    <nav> (نفس القائمة) </nav>
+    <div class="container" style="margin-top: 120px;">
+        <h2 class="section-title">📍 أين نقع؟</h2>
+        <div id="map"></div>
+        <div style="margin-top: 20px; text-align: center; color: #666;">عمان، الأردن - بالقرب من الدوار السابع</div>
+    </div>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script>
+        var map = L.map('map').setView([31.9539, 35.9106], 17);
+        L.tileLayer('https://{s}.google.com/vt/lyrs=s,h&x={x}&y={y}&z={z}',{subdomains:['mt0','mt1','mt2','mt3']}).addTo(map);
+        L.marker([31.9539, 35.9106]).addTo(map).bindPopup('Loving Homes Hotel').openPopup();
+    </script>
+    <div class="page-nav">
+        <a href="booking.html" class="circle-btn">→</a>
+        <a href="contact.html" class="circle-btn">←</a>
+    </div>
+</body>
+</html>
